@@ -283,8 +283,8 @@
     "name": "Cry of Fear",
     "minutes": 42,
     "hours": 0.7,
-    "minutes_recent": 20,
-    "recent": true,
+    "minutes_recent": 0,
+    "recent": false,
     "cover": "steam-covers/223710.jpg"
   },
   {
