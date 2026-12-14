@@ -5,9 +5,17 @@
     "cover": "playlist-covers/9061797457.jpg",
     "desc": "",
     "creator": "归心.",
-    "song_count": 537,
+    "song_count": 538,
     "source_url": "https://y.qq.com/n/ryqq/playlist/9061797457",
     "songs": [
+      {
+        "name": "剑心",
+        "singers": "张杰",
+        "album": "古剑奇谭 电视原声带",
+        "interval": 252,
+        "songmid": "001ICqTe0z2YCL",
+        "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001FAl9t3CiO9S.jpg"
+      },
       {
         "name": "疑心病",
         "singers": "任然",
