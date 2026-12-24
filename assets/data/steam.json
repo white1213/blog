@@ -137,10 +137,10 @@
   {
     "appid": 489830,
     "name": "The Elder Scrolls V: Skyrim Special Edition",
-    "minutes": 556,
+    "minutes": 561,
     "hours": 9.3,
-    "minutes_recent": 0,
-    "recent": false,
+    "minutes_recent": 4,
+    "recent": true,
     "cover": "steam-covers/489830.jpg"
   },
   {
@@ -164,10 +164,10 @@
   {
     "appid": 960990,
     "name": "Beyond: Two Souls",
-    "minutes": 232,
-    "hours": 3.9,
-    "minutes_recent": 0,
-    "recent": false,
+    "minutes": 304,
+    "hours": 5.1,
+    "minutes_recent": 71,
+    "recent": true,
     "cover": "steam-covers/960990.jpg"
   },
   {
@@ -187,6 +187,15 @@
     "minutes_recent": 0,
     "recent": false,
     "cover": "steam-covers/322330.jpg"
+  },
+  {
+    "appid": 21690,
+    "name": "Resident Evil 5",
+    "minutes": 149,
+    "hours": 2.5,
+    "minutes_recent": 65,
+    "recent": true,
+    "cover": "steam-covers/21690.jpg"
   },
   {
     "appid": 543460,
@@ -216,15 +225,6 @@
     "cover": "steam-covers/1568590.jpg"
   },
   {
-    "appid": 21690,
-    "name": "Resident Evil 5",
-    "minutes": 83,
-    "hours": 1.4,
-    "minutes_recent": 0,
-    "recent": false,
-    "cover": "steam-covers/21690.jpg"
-  },
-  {
     "appid": 1051310,
     "name": "Paper Dolls Original",
     "minutes": 69,
@@ -250,6 +250,15 @@
     "minutes_recent": 0,
     "recent": false,
     "cover": "steam-covers/674750.jpg"
+  },
+  {
+    "appid": 883710,
+    "name": "Resident Evil 2",
+    "minutes": 47,
+    "hours": 0.8,
+    "minutes_recent": 47,
+    "recent": true,
+    "cover": "steam-covers/883710.jpg"
   },
   {
     "appid": 108600,

@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "months": [
+    {
+      "month": "2026-12",
+      "hours_total": 3.2,
+      "games": [
+        {
+          "name": "Beyond: Two Souls",
+          "hours": 1.2
+        },
+        {
+          "name": "Resident Evil 5",
+          "hours": 1.1
+        },
+        {
+          "name": "Resident Evil 2",
+          "hours": 0.8
+        },
+        {
+          "name": "The Elder Scrolls V: Skyrim Special Edition",
+          "hours": 0.1
+        }
+      ]
+    },
     {
       "month": "2026-11",
       "hours_total": 0.4,
