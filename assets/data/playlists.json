@@ -5,9 +5,17 @@
     "cover": "playlist-covers/9061797457.jpg",
     "desc": "",
     "creator": "归心.",
-    "song_count": 538,
+    "song_count": 539,
     "source_url": "https://y.qq.com/n/ryqq/playlist/9061797457",
     "songs": [
+      {
+        "name": "不该 (with aMEI)",
+        "singers": "周杰伦 / 张惠妹",
+        "album": "周杰伦的床边故事",
+        "interval": 291,
+        "songmid": "000sxzol11raSd",
+        "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000003RMaRI1iFoYd.jpg"
+      },
       {
         "name": "剑心",
         "singers": "张杰",
