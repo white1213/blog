@@ -99,6 +99,15 @@
     "cover": "steam-covers/414700.jpg"
   },
   {
+    "appid": 489830,
+    "name": "The Elder Scrolls V: Skyrim Special Edition",
+    "minutes": 691,
+    "hours": 11.5,
+    "minutes_recent": 134,
+    "recent": true,
+    "cover": "steam-covers/489830.jpg"
+  },
+  {
     "appid": 960910,
     "name": "Heavy Rain",
     "minutes": 669,
@@ -135,15 +144,6 @@
     "cover": "steam-covers/242760.jpg"
   },
   {
-    "appid": 489830,
-    "name": "The Elder Scrolls V: Skyrim Special Edition",
-    "minutes": 561,
-    "hours": 9.3,
-    "minutes_recent": 4,
-    "recent": true,
-    "cover": "steam-covers/489830.jpg"
-  },
-  {
     "appid": 286690,
     "name": "Metro 2033 Redux",
     "minutes": 440,
@@ -164,9 +164,9 @@
   {
     "appid": 960990,
     "name": "Beyond: Two Souls",
-    "minutes": 304,
-    "hours": 5.1,
-    "minutes_recent": 71,
+    "minutes": 314,
+    "hours": 5.2,
+    "minutes_recent": 82,
     "recent": true,
     "cover": "steam-covers/960990.jpg"
   },
@@ -243,6 +243,15 @@
     "cover": "steam-covers/792300.jpg"
   },
   {
+    "appid": 883710,
+    "name": "Resident Evil 2",
+    "minutes": 61,
+    "hours": 1.0,
+    "minutes_recent": 61,
+    "recent": true,
+    "cover": "steam-covers/883710.jpg"
+  },
+  {
     "appid": 674750,
     "name": "Yet Another Zombie Defense HD",
     "minutes": 56,
@@ -250,15 +259,6 @@
     "minutes_recent": 0,
     "recent": false,
     "cover": "steam-covers/674750.jpg"
-  },
-  {
-    "appid": 883710,
-    "name": "Resident Evil 2",
-    "minutes": 47,
-    "hours": 0.8,
-    "minutes_recent": 47,
-    "recent": true,
-    "cover": "steam-covers/883710.jpg"
   },
   {
     "appid": 108600,
