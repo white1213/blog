@@ -189,6 +189,15 @@
     "cover": "steam-covers/322330.jpg"
   },
   {
+    "appid": 883710,
+    "name": "Resident Evil 2",
+    "minutes": 177,
+    "hours": 3.0,
+    "minutes_recent": 177,
+    "recent": true,
+    "cover": "steam-covers/883710.jpg"
+  },
+  {
     "appid": 21690,
     "name": "Resident Evil 5",
     "minutes": 149,
@@ -241,15 +250,6 @@
     "minutes_recent": 0,
     "recent": false,
     "cover": "steam-covers/792300.jpg"
-  },
-  {
-    "appid": 883710,
-    "name": "Resident Evil 2",
-    "minutes": 61,
-    "hours": 1.0,
-    "minutes_recent": 61,
-    "recent": true,
-    "cover": "steam-covers/883710.jpg"
   },
   {
     "appid": 674750,

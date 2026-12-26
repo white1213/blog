@@ -2,6 +2,10 @@
   "since": "2026-11",
   "games": [
     {
+      "name": "Resident Evil 2",
+      "hours_added": 3.0
+    },
+    {
       "name": "The Elder Scrolls V: Skyrim Special Edition",
       "hours_added": 2.2
     },
@@ -12,10 +16,6 @@
     {
       "name": "Resident Evil 5",
       "hours_added": 1.2
-    },
-    {
-      "name": "Resident Evil 2",
-      "hours_added": 1.0
     },
     {
       "name": "Cry of Fear",
