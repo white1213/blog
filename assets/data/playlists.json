@@ -5,9 +5,17 @@
     "cover": "playlist-covers/9061797457.jpg",
     "desc": "",
     "creator": "归心.",
-    "song_count": 539,
+    "song_count": 540,
     "source_url": "https://y.qq.com/n/ryqq/playlist/9061797457",
     "songs": [
+      {
+        "name": "六月的雨",
+        "singers": "胡歌",
+        "album": "仙剑奇侠传 电视剧原声带",
+        "interval": 227,
+        "songmid": "004ND60i0f49Tf",
+        "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002fNZDg1LHT3o.jpg"
+      },
       {
         "name": "不该 (with aMEI)",
         "singers": "周杰伦 / 张惠妹",
