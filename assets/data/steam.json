@@ -162,6 +162,15 @@
     "cover": "steam-covers/286690.jpg"
   },
   {
+    "appid": 883710,
+    "name": "Resident Evil 2",
+    "minutes": 424,
+    "hours": 7.1,
+    "minutes_recent": 424,
+    "recent": true,
+    "cover": "steam-covers/883710.jpg"
+  },
+  {
     "appid": 1546990,
     "name": "Grand Theft Auto: Vice City - The Definitive Edition",
     "minutes": 400,
@@ -169,15 +178,6 @@
     "minutes_recent": 0,
     "recent": false,
     "cover": "steam-covers/1546990.jpg"
-  },
-  {
-    "appid": 883710,
-    "name": "Resident Evil 2",
-    "minutes": 260,
-    "hours": 4.3,
-    "minutes_recent": 260,
-    "recent": true,
-    "cover": "steam-covers/883710.jpg"
   },
   {
     "appid": 238320,
@@ -205,6 +205,15 @@
     "minutes_recent": 65,
     "recent": true,
     "cover": "steam-covers/21690.jpg"
+  },
+  {
+    "appid": 1119980,
+    "name": "In Sound Mind",
+    "minutes": 139,
+    "hours": 2.3,
+    "minutes_recent": 139,
+    "recent": true,
+    "cover": "steam-covers/1119980.jpg"
   },
   {
     "appid": 543460,

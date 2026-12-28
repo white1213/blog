@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "months": [
     {
       "month": "2026-12",
-      "hours_total": 15.7,
+      "hours_total": 20.8,
       "games": [
         {
           "name": "Beyond: Two Souls",
@@ -11,7 +11,11 @@
         },
         {
           "name": "Resident Evil 2",
-          "hours": 4.3
+          "hours": 7.1
+        },
+        {
+          "name": "In Sound Mind",
+          "hours": 2.3
         },
         {
           "name": "The Elder Scrolls V: Skyrim Special Edition",
