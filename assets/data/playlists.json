@@ -5,9 +5,41 @@
     "cover": "playlist-covers/9061797457.jpg",
     "desc": "",
     "creator": "归心.",
-    "song_count": 540,
+    "song_count": 544,
     "source_url": "https://y.qq.com/n/ryqq/playlist/9061797457",
     "songs": [
+      {
+        "name": "身后",
+        "singers": "张惠妹",
+        "album": "偷故事的人",
+        "interval": 266,
+        "songmid": "000N6Kb132nQwo",
+        "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001vt8C105tVY0.jpg"
+      },
+      {
+        "name": "人质",
+        "singers": "张惠妹",
+        "album": "我要快乐 (Deluxe Version)",
+        "interval": 232,
+        "songmid": "001piXHg0PoYty",
+        "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000xjJ1T0rHQhi.jpg"
+      },
+      {
+        "name": "趁早",
+        "singers": "张惠妹",
+        "album": "不顾一切",
+        "interval": 326,
+        "songmid": "002Wvw4J1bEUqe",
+        "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000iHM083qltkN.jpg"
+      },
+      {
+        "name": "连名带姓",
+        "singers": "张惠妹",
+        "album": "偷故事的人",
+        "interval": 333,
+        "songmid": "0015s0SB2XQcvA",
+        "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001vt8C105tVY0.jpg"
+      },
       {
         "name": "六月的雨",
         "singers": "胡歌",
