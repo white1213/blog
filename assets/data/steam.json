@@ -126,6 +126,15 @@
     "cover": "steam-covers/960910.jpg"
   },
   {
+    "appid": 883710,
+    "name": "Resident Evil 2",
+    "minutes": 663,
+    "hours": 11.1,
+    "minutes_recent": 663,
+    "recent": true,
+    "cover": "steam-covers/883710.jpg"
+  },
+  {
     "appid": 1326470,
     "name": "Sons Of The Forest",
     "minutes": 653,
@@ -160,15 +169,6 @@
     "minutes_recent": 0,
     "recent": false,
     "cover": "steam-covers/286690.jpg"
-  },
-  {
-    "appid": 883710,
-    "name": "Resident Evil 2",
-    "minutes": 424,
-    "hours": 7.1,
-    "minutes_recent": 424,
-    "recent": true,
-    "cover": "steam-covers/883710.jpg"
   },
   {
     "appid": 1546990,

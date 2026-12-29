@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "months": [
     {
       "month": "2026-12",
-      "hours_total": 20.8,
+      "hours_total": 24.7,
       "games": [
+        {
+          "name": "Resident Evil 2",
+          "hours": 11.1
+        },
         {
           "name": "Beyond: Two Souls",
           "hours": 8.0
-        },
-        {
-          "name": "Resident Evil 2",
-          "hours": 7.1
         },
         {
           "name": "In Sound Mind",
