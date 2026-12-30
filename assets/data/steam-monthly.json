@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "months": [
     {
       "month": "2026-12",
-      "hours_total": 24.7,
+      "hours_total": 27.8,
       "games": [
         {
           "name": "Resident Evil 2",
-          "hours": 11.1
+          "hours": 14.1
         },
         {
           "name": "Beyond: Two Souls",
